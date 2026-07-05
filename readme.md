@@ -1,8 +1,8 @@
-\# 🏥 Hospital Appointment and Patient Management System
+# 🏥 Hospital Appointment and Patient Management System
 
 
 
-A console-based \*\*Hospital Appointment and Patient Management System\*\* developed in \*\*C++\*\* as part of a \*\*group project\*\* for the \*\*Introduction to Programming\*\* module in my \*\*BSc Mathematics and Computer Science\*\* degree.
+A console-based **Hospital Appointment and Patient Management System** developed in **C++** as part of a **group project** for the **Introduction to Programming** module in my **BSc Mathematics and Computer Science** degree.
 
 
 
@@ -10,83 +10,83 @@ The project demonstrates the application of fundamental C++ programming concepts
 
 
 
-\---
+---
 
 
 
-\## 📋 Features
+## 📋 Features
 
 
 
-\### 👤 Patient Registration
+### 👤 Patient Registration
 
 
 
-\* Register patients with personal and contact information.
+* Register patients with personal and contact information.
 
-\* Store next-of-kin and emergency contact details.
+* Store next-of-kin and emergency contact details.
 
-\* Record consultation reasons and patient demographics.
-
-
-
-\### 📅 Appointment Management
+* Record consultation reasons and patient demographics.
 
 
 
-\* Book appointments using predefined time slots.
-
-\* Prevent double-booking of appointment slots.
-
-\* Maintain a basic appointment history for each patient.
-
-\* Search appointment records using recursion.
+### 📅 Appointment Management
 
 
 
-\### 💬 Patient Notes
+* Book appointments using predefined time slots.
+
+* Prevent double-booking of appointment slots.
+
+* Maintain a basic appointment history for each patient.
+
+* Search appointment records using recursion.
 
 
 
-\* Add comments to individual patient records.
-
-\* Search and retrieve comments using the patient ID.
+### 💬 Patient Notes
 
 
 
-\### 🔍 Patient Search
+* Add comments to individual patient records.
+
+* Search and retrieve comments using the patient ID.
 
 
 
-\* Search for patients using their unique ID.
-
-\* Display all registered patient information.
-
-\* View appointment history and patient details.
+### 🔍 Patient Search
 
 
 
-\### 💳 Billing
+* Search for patients using their unique ID.
+
+* Display all registered patient information.
+
+* View appointment history and patient details.
 
 
 
-\* Generate a simple bill using consultation and medication fees.
+### 💳 Billing
 
 
 
-\### 🔐 Login System
+* Generate a simple bill using consultation and medication fees.
 
 
 
-\* Basic administrator login with limited login attempts.
+### 🔐 Login System
 
 
 
-\---
+* Basic administrator login with limited login attempts.
 
 
 
-\## 🧠 Programming Concepts Demonstrated
+---
+
+
+
+## 🧠 Programming Concepts Demonstrated
 
 
 
@@ -94,59 +94,59 @@ This project demonstrates the following C++ concepts:
 
 
 
-\* Arrays and multi-dimensional arrays
+* Arrays and multi-dimensional arrays
 
-\* Functions and modular programming
+* Functions and modular programming
 
-\* Conditional statements
+* Conditional statements
 
-\* Iteration (loops)
+* Iteration (loops)
 
-\* String manipulation
+* String manipulation
 
-\* Recursion
+* Recursion
 
-\* Console input and output
+* Console input and output
 
-\* Menu-driven program design
+* Menu-driven program design
 
-\* Basic data management
-
-
-
-\---
+* Basic data management
 
 
 
-\## 💻 Technologies Used
+---
 
 
 
-\* \*\*Language:\*\* C++
-
-\* \*\*Compiler:\*\* Any standard C++ compiler (Visual Studio, Code::Blocks, g++, etc.)
-
-\* \*\*Platform:\*\* Console Application
+## 💻 Technologies Used
 
 
 
-\---
+* **Language:** C++
+
+* **Compiler:** Any standard C++ compiler (Visual Studio, Code::Blocks, g++, etc.)
+
+* **Platform:** Console Application
 
 
 
-\## ▶️ How to Run
+---
 
 
 
-1\. Clone the repository.
+## ▶️ How to Run
 
-2\. Open the project in your preferred C++ IDE or editor.
 
-3\. Compile the source code.
 
-4\. Run the executable.
+1. Clone the repository.
 
-5\. Log in using the default credentials:
+2. Open the project in your preferred C++ IDE or editor.
+
+3. Compile the source code.
+
+4. Run the executable.
+
+5. Log in using the default credentials:
 
 
 
@@ -160,23 +160,23 @@ Password: pass123
 
 
 
-\---
+---
 
 
 
-\## 🎓 Academic Context
+## 🎓 Academic Context
 
 
 
-This project was completed as a \*\*group assignment\*\* for the \*\*Introduction to Programming\*\* module. Its primary objective was to apply introductory C++ programming concepts by developing a practical console-based application.
+This project was completed as a **group assignment** for the **Introduction to Programming** module. Its primary objective was to apply introductory C++ programming concepts by developing a practical console-based application.
 
 
 
-\---
+---
 
 
 
-\## 📈 Future Improvements
+## 📈 Future Improvements
 
 
 
@@ -184,33 +184,33 @@ Potential enhancements include:
 
 
 
-\* File-based data storage
+* File-based data storage
 
-\* Database integration
+* Database integration
 
-\* Object-Oriented Programming (classes and objects)
+* Object-Oriented Programming (classes and objects)
 
-\* Appointment cancellation and rescheduling
+* Appointment cancellation and rescheduling
 
-\* Improved billing calculations
+* Improved billing calculations
 
-\* Enhanced authentication and security
-
-
-
-\---
+* Enhanced authentication and security
 
 
 
-\## 👩‍💻 Author
+---
 
 
 
-This repository is maintained by \*\*Pinky\*\* as part of my academic portfolio.
+## 👩‍💻 Author
 
 
 
-\*\*Note:\*\* This project was originally developed as a \*\*group assignment\*\* for the Introduction to Programming module.
+This repository is maintained by **Pinky** as part of my academic portfolio.
+
+
+
+**Note:** This project was originally developed as a **group assignment** for the Introduction to Programming module.
 
 
 
